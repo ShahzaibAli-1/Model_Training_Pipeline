@@ -1,0 +1,107 @@
+# =====================================================================================
+# GitHub release for the paper:
+# "QLoRA-Adapted Whisper for Recognising Pakistani Medicine Names in Urdu Clinical Speech"
+#
+# WHITELIST: everything is ignored except the data-cleaning and fine-tuning source code
+# listed below. To publish a new file, add a "!" line for it in the matching section.
+# =====================================================================================
+
+# ---- 1. Ignore everything at the top level ---------------------------------------
+/*
+!/.gitignore
+
+# ---- 2. Data cleaning pipeline (paper: dataset collection and quality control) -----
+!/scripts/
+/scripts/*
+!/scripts/01_audio_qa.py
+!/scripts/02_asr_verify.py
+!/scripts/03_score_labels.py
+!/scripts/05_make_review_page.py
+# 04_build_dataset.py is excluded because it contains a list of real speaker names.
+# Replace the names with anonymous codes (S01, S02, ...) before un-ignoring it.
+
+# ---- 3. Fine-tuning code (paper: base replication and extended model) ---------------
+!/training/
+/training/*
+!/training/medtext.py
+!/training/train_qlora.py
+!/training/train_urdu.py
+!/training/gen_synth.py
+!/training/merge_export.py
+!/training/run_pipeline.sh
+!/training/run_urdu_pipeline.sh
+!/training/WHISPER_TRAINING.md
+
+# ---- 5. Named files and folders that must never be uploaded --------------------------
+# (Rule 1 already blocks them; they are listed here so the intent is explicit.)
+
+# Secrets and local environment
+/.env
+/.venv/
+
+# Raw annotation export (real speaker audio and names)
+/MedVoice_Annotations_2026-11-16_1253/
+/MedVoice_Annotations_2026-11-16_1253.zip
+
+# Dataset audio and metadata (private recordings)
+/dataset/
+
+# Scratch work and intermediate pipeline files
+/work/
+
+# Files in scripts/ that are not published
+/scripts/04_build_dataset.py
+/scripts/train_whisper.py
+/scripts/dataset_README.md
+/scripts/__pycache__/
+
+# Files in training/ that are not published
+/training/outputs/
+/training/live_test_api.py
+/training/tts_pilot.py
+/training/__pycache__/
+
+# The whole paper folder (LaTeX, analysis, evaluation, zips) is kept private
+/Research_Paper/
+
+# ---- 6. Always ignored, even inside whitelisted folders ------------------------------
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model weights, checkpoints and large binaries
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+
+# Audio, archives and LaTeX build output
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls

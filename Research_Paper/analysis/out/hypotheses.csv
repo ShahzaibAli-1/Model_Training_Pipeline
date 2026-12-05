@@ -1,0 +1,16 @@
+H,hypothesis,test,statistic,p,effect,ci,supported
+H1,QLoRA adaptation (base-paper method) improves exact name accuracy over zero-shot Whisper,McNemar exact (S1),30/5,2.2361520677804947e-05,0.23809523809523808,[0.13333333 0.33333333],True
+H2a,"Extended > base replication, raw exact match (S1)",McNemar exact (S1),15/18,0.7283324808813632,-0.02857142857142857,[-0.14285714  0.08571429],False
+H2c,Extended has lower per-clip CER than base replication (S1),Wilcoxon signed-rank (S1),W=2722,0.846178682314248,0.005249693505996027,[-0.02401163  0.03570856],False
+H2b,"Extended > base replication, raw exact match (S2)",McNemar exact (S2),14/9,0.4048728942871094,0.047619047619047616,[-0.03809524  0.13333333],False
+H2d,Extended has lower per-clip CER than base replication (S2),Wilcoxon signed-rank (S2),W=2387,0.19873315225568766,-0.019476598720296195,[-0.04949141  0.00854792],False
+H3-S1-base,"Catalogue snapping raises exact match (Base (replication), S1)",McNemar exact (S1),32/0,4.656612873077393e-10,0.3047619047619048,[0.21904762 0.39047619],True
+H3-S1-ext,"Catalogue snapping raises exact match (Extended, S1)",McNemar exact (S1),29/0,3.725290298461914e-09,0.2761904761904762,[0.19047619 0.36190476],True
+H3-S2-base,"Catalogue snapping raises exact match (Base (replication), S2)",McNemar exact (S2),39/1,7.457856554538012e-11,0.3619047619047619,[0.26666667 0.45714286],True
+H3-S2-ext,"Catalogue snapping raises exact match (Extended, S2)",McNemar exact (S2),34/1,2.0954757928848267e-09,0.3142857142857143,[0.21904762 0.40952381],True
+H2e,Extended+snap > base replication+snap (S1),McNemar exact (S1),8/14,0.28627872467041016,-0.05714285714285714,[-0.14285714  0.02857143],False
+H2f,Extended+snap > base replication+snap (S2),McNemar exact (S2),10/10,1.0,0.0,[-0.08571429  0.08571429],False
+H4a,Extended recognises unseen names from unseen voices (S3) better than zero-shot,McNemar exact (S3),152/0,3.503246160812043e-46,0.5448028673835126,[0.4874552  0.60573477],True
+H4b,Extended recognises unseen names from unseen voices (S4) better than zero-shot,McNemar exact (S4),176/0,2.088097429759528e-53,0.5906040268456376,[0.53355705 0.6442953 ],True
+H5,Replay preserves general Urdu: extended WER not worse than zero-shot by >1 point (FLEURS),Paired bootstrap non-inferiority (S5),dWER=-2.33pt,0.0,-0.023294312403925738,[-0.03107753 -0.01574134],True
+H6,Degraded recordings (narrowband/saturated/gated) lower recognition odds,"GEE logistic, degraded coef (snapped DV)",OR=1.01,0.9772435728673078,0.010638936844979541,"[0.4865715944590006, 2.0993947724032664]",False

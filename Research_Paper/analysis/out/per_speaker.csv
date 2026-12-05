@@ -1,0 +1,33 @@
+sid,model,n,exact,exact_snap
+S01,Base (replication),46,0.391304347826087,0.8478260869565217
+S01,Extended,46,0.391304347826087,0.8043478260869565
+S02,Base (replication),44,0.3181818181818182,0.6818181818181818
+S02,Extended,44,0.4090909090909091,0.75
+S03,Base (replication),24,0.125,0.5416666666666666
+S03,Extended,24,0.20833333333333334,0.5416666666666666
+S04,Base (replication),20,0.55,0.7
+S04,Extended,20,0.5,0.6
+S05,Base (replication),10,0.3,0.6
+S05,Extended,10,0.2,0.4
+S06,Base (replication),10,0.6,0.6
+S06,Extended,10,0.5,0.6
+S07,Base (replication),10,0.5,0.8
+S07,Extended,10,0.6,0.6
+S08,Base (replication),8,0.25,0.5
+S08,Extended,8,0.125,0.25
+S09,Base (replication),8,0.125,0.5
+S09,Extended,8,0.125,0.375
+S10,Base (replication),8,0.625,0.875
+S10,Extended,8,0.5,0.875
+S11,Base (replication),6,0.5,0.8333333333333334
+S11,Extended,6,0.0,0.6666666666666666
+S12,Base (replication),6,0.0,0.3333333333333333
+S12,Extended,6,0.3333333333333333,0.6666666666666666
+S13,Base (replication),4,0.0,0.75
+S13,Extended,4,0.5,0.75
+S14,Base (replication),2,1.0,1.0
+S14,Extended,2,1.0,1.0
+S15,Base (replication),2,0.0,0.0
+S15,Extended,2,0.0,0.5
+S16,Base (replication),2,0.5,0.5
+S16,Extended,2,0.0,0.5
